@@ -1,0 +1,58 @@
+# Eeffoc's Kingdom
+
+![Eeffoc's Kingdom: Chief Eeffoc and his Lady beside their raccoon town](pictures/eeffocs-kingdom.jpg)
+
+**A free raccoon town-building game, with an attitude.** Build a painted town, send your raccoons to work, fight your way up the road, then sit on the couch and play games with Chief Eeffoc and his Lady. Set to my own banjo soundtrack.
+
+Don't feel like building? Turn on **Auto Mode**. Eeffoc builds the whole town himself and tells you why, while you watch and enjoy the music.
+
+**By Anthony W. Ford, Jr. (Tony Ford) & AI Team**
+
+| | |
+|---|---|
+| ![A town full of raccoons, houses, mills and mines](pictures/town.jpg) | ![Eeffoc and his Lady playing games on the couch](pictures/couch.jpg) |
+| **Your town.** 64 lots, up to level 100 | **The game room.** Twelve games on Eeffoc's couch |
+| ![A raccoon miner standing on top of the mine](pictures/mine.jpg) | ![Raccoons fighting rabbits and boars on the road](pictures/road.jpg) |
+| **The mines.** Dig for ore, treasure and fossils | **The road.** Bandits, bosses, caves and other cities |
+
+## Get the demo
+
+Version **1.11.0** · [What's new](WHATS-NEW.md)
+
+| For | Download | How to start |
+|---|---|---|
+| Android 7 or newer | [EeffocsKingdom-Demo.apk](EeffocsKingdom-Demo.apk) | Open the file on your phone and allow the install. **New:** not tested on a phone yet, so please tell us how it goes |
+| Windows 10 and 11, 64-bit | [EeffocsKingdom-Demo.exe](EeffocsKingdom-Demo.exe) | Double-click it. Nothing gets installed |
+| Linux, 64-bit Intel or AMD (x86-64) | [EeffocsKingdom-Demo-Linux](EeffocsKingdom-Demo-Linux) | Allow it to run as a program, then double-click it |
+
+- **Windows and Linux need a browser on the computer:** Edge, Chrome, Chromium or Brave. The game uses it to open its own window. Windows already has Edge.
+- **Windows may show a blue "protected your PC" box,** because the program has no paid certificate. Only download it from this page or TonyFord.us. To make sure your copy is the real one, compare it with [CHECKSUMS.txt](CHECKSUMS.txt): right-click the folder, open a terminal, and run `certutil -hashfile EeffocsKingdom-Demo.exe SHA256`. If it matches, choose **More info**, then **Run anyway**.
+- Everything is inside the file, music too. It works without the internet.
+
+## Your town and updates
+
+- **Windows:** your town is in the folder **Eeffoc Save Data**, next to the EXE. To update, put the new EXE in the same place. Keep that folder.
+- **Android:** install the new version over the old one. Uninstalling it deletes your town.
+- **Linux:** your town is in `~/.local/share/eeffocs-kingdom-demo`. Replace the program and keep that folder.
+- You can also copy a backup code in the game under **Menu > Unlock**.
+
+## What is in it
+
+- Build a town with 64 lots, up to level 100
+- **Auto Mode:** let Eeffoc build it and explain every move, or just watch and enjoy the music. On or off any time
+- Six bots with real jobs: they run the city, mine, fish, trade and scout
+- A road full of bandits, caves to dig, and other cities to find
+- A game room with twelve small games. Good scores earn peanuts, and peanuts buy boosts
+- Fishing, trade routes, heroes, a pet called Nugget, and a 20-song album
+
+## Send us your ideas
+
+It is a demo, and it is still growing. Open the **Issues** tab and tell us what you would add, or what broke. If something broke, please say which version you have, your phone or computer (Android 14, Windows 11 and so on), and what you did right before it happened.
+
+## The rules
+
+Free, always. No ads, nothing for sale, no donations, no tracking. Not open source: please do not copy, change or rebrand it.
+
+More free games and software at [TonyFord.us](https://tonyford.us/)
+
+By Anthony W. Ford, Jr. (Tony Ford) & AI Team
