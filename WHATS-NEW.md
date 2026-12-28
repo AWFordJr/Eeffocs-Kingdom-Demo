@@ -2,6 +2,36 @@
 
 By Anthony W. Ford, Jr. (Tony Ford) & AI Team
 
+## 1.15.0 (December 28, 2026)
+
+**The big one: a jukebox, a lot more couch games, and mines worth digging.**
+
+**Added**
+
+- **The jukebox.** It sits in your house at Coffee Creek and plays Songs from the Kingdom, in my own voice. "My Name Is Tony Ford" is there from the start. The other three are lost out in the world, and you have to find them.
+- **Fifteen new couch games.** That makes thirty-four. Nine of the new ones are lost cartridges you find first. **Twenty-three are only found in Eeffoc's Kingdom, not on the website.** They wear a crown.
+- **Fishing at Coffee Creek,** as long as you like, with fish of its own and friendly contests.
+- **The Groundhog,** a pet for the mines. Upgrade him until he digs like a machine.
+- **Critters in the mines** that drop mining nuts. Spend the nuts on tools that make your hired miners stronger for good.
+- **Nugget digs too.** Grab a pink crystal and he clears the whole screen with a fireball.
+- **Twelve new ores,** fifteen other things to dig up and sell, and a board where somebody always wants an ore.
+- **TNT in the Wishing Fountain.** Once in a while, something comes out.
+- **A nap on the nap couch,** with the jukebox playing.
+
+**Changed**
+
+- **Any pick can dig the top of every mine.** Only the deep parts need a better one.
+- **Crystals stack.** Each one adds 30 seconds, up to two minutes.
+- **On the road, your hero walks straight to your finger or your mouse.**
+- **Rivergate Lake never runs out.** Rare fish are harder to catch in town waters.
+- **Coins past the maximum get given away** to folks who need them. Nobody goes without.
+- Garden Legs is now Runaway Trash Train.
+
+**Fixed**
+
+- **In your house, one tap could count twice.** A card would flash and close, or buy something by itself. The nap couch was the worst of it.
+- Only one fishing line shows now.
+
 ## 1.14.0 (December 28, 2026)
 
 **You have neighbors now.**
