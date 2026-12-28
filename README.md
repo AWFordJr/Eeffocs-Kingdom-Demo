@@ -13,13 +13,13 @@ Don't feel like building? Turn on **Auto Mode**. Eeffoc builds the whole town hi
 | ![A town full of raccoons, houses, mills and mines](pictures/town.jpg) | ![Eeffoc and his Lady playing games on the couch](pictures/couch.jpg) |
 | **Your town.** 64 lots, up to level 100 | **The game room.** Fifteen games on Eeffoc's couch |
 | ![A raccoon miner standing on top of the mine](pictures/mine.jpg) | ![Raccoons fighting rabbits and boars on the road](pictures/road.jpg) |
-| **The mines.** Dig for ore, treasure and fossils | **The road.** Bandits, bosses, caves and other cities |
+| **The mines.** Hire a crew and dig for ore, treasure and lost artifacts | **The road.** Bandits, bosses, caves and other cities |
 | ![Eeffoc's Lady on the dock while TNT sends a pile of fish into the air](pictures/fishing.jpg) | ![A tabby cat and Eeffoc on the road](pictures/pets.jpg) |
 | **The pond.** Rod, net, TNT, or a bathtub on a crane | **Pets.** Strays you meet on the road, yours for good |
 
 ## Get the demo
 
-Version **1.12.0** · [What's new](WHATS-NEW.md)
+Version **1.13.0** · [What's new](WHATS-NEW.md)
 
 | For | Download | How to start |
 |---|---|---|

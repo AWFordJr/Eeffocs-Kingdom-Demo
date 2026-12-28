@@ -2,6 +2,28 @@
 
 By Anthony W. Ford, Jr. (Tony Ford) & AI Team
 
+## 1.13.0 (December 28, 2026)
+
+**Miners who really mine.**
+
+**Added**
+
+- **Three ways to dig,** and you pick: back and forth across each layer, in lanes, or straight for the ore.
+- **Hired miners dig right beside you.** Up to two of them, down in the shaft with you.
+- **The Foreman.** He sells the full bags and buys your picks, bags and miners. Win the Foreman Acorn in a fight on the trail and he is yours for good. He never touches your saved coins.
+- **Very rare artifacts,** way down where you need the diamond pick.
+
+**Changed**
+
+- **The pink crystal** breaks anything in one hit for 30 seconds, even rock that is too tough for your pick. The blue one does that too, and your ore counts double.
+- **Auto mining is unlocked now,** the same way as auto fishing and auto sell: with a special acorn from the trail. Auto Mode in your home city is still free from the start. If you were already mining, you keep it.
+- There is room for two hired miners. If you paid for a third, you get the coins back.
+
+**Fixed**
+
+- Bots no longer buy things with your coins while you are in the mine or on the road.
+- The money shows up the moment you tap "Send it up".
+
 ## 1.12.0 (December 27, 2026)
 
 **The big one.** Your town moves over by itself.
