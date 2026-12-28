@@ -1,0 +1,27 @@
+name: "Tell us what you think"
+description: "The game, the music, and your ideas"
+title: "What I think: "
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for playing. Answer one or all of them, and be honest. What you write here is public, so please leave out anything private."
+  - type: textarea
+    id: game
+    attributes:
+      label: "The game"
+      description: "What did you like? What got boring, or made no sense?"
+  - type: textarea
+    id: music
+    attributes:
+      label: "The music"
+      description: "Does it fit? Which song stuck with you, and which one would you skip?"
+  - type: textarea
+    id: ideas
+    attributes:
+      label: "Your ideas"
+      description: "What would you add?"
+  - type: input
+    id: device
+    attributes:
+      label: "What did you play on?"
+      description: "Android, Windows or Linux. You can skip this one."

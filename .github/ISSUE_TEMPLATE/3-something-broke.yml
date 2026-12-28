@@ -1,0 +1,27 @@
+name: "Something broke"
+description: "Tell us what went wrong so we can fix it"
+title: "Broken: "
+body:
+  - type: markdown
+    attributes:
+      value: "What you write here is public, so please leave out anything private."
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: "What did you do right before that?"
+  - type: input
+    id: version
+    attributes:
+      label: "Which version?"
+      description: "In the game: Menu, then About."
+  - type: input
+    id: device
+    attributes:
+      label: "Your phone or computer"
+      description: "Android 14, Windows 11 and so on."

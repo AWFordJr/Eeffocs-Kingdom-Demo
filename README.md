@@ -19,6 +19,8 @@ Don't feel like building? Turn on **Auto Mode**. Eeffoc builds the whole town hi
 | ![Nova, a raccoon in a purple jacket, in her painted workshop](pictures/neighbors.jpg) | ![A teapot house, a tree house and a barge house by the water](pictures/coffee-creek.jpg) |
 | **The neighbors.** Six raccoons with their own towns and shops | **Coffee Creek.** Trade for a house and fix it up |
 
+**Tried it?** [Tell us what you think](#played-it-tell-us-what-you-think) about the game and the music, and what you would add.
+
 ## Get the demo
 
 Version **1.14.0** · [What's new](WHATS-NEW.md)
@@ -53,9 +55,17 @@ Version **1.14.0** · [What's new](WHATS-NEW.md)
 - Pets to meet and name: a tabby, a crow, a possum, a frog and a small dragon called Nugget
 - Trade routes, heroes, a gargoyle, and a 20-song album
 
-## Send us your ideas
+## Played it? Tell us what you think
 
-That is the whole point of this demo. **You play it, you tell us what you would add, and good ideas go in the game.** Open the [**Issues**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/issues) tab (you need a free GitHub account) and tell us what you would add, or what broke. If something broke, please say which version you have, your phone or computer (Android 14, Windows 11 and so on), and what you did right before it happened.
+That is the whole point of this demo. **You play it, you tell us, and good ideas go in the game.** Three things we want to know:
+
+1. **The game.** What did you like? What got boring, or made no sense?
+2. **The music.** Does it fit? Which song stuck with you, and which one would you skip?
+3. **Your ideas.** What would you add? Places, characters, couch games, pets, anything.
+
+[**Tell us what you think**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/issues/new?template=1-what-do-you-think.yml) · [**Send an idea**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/issues/new?template=2-idea.yml) · [**Something broke**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/issues/new?template=3-something-broke.yml)
+
+Answer one question or all of them. Be honest, we can take it. You need a free GitHub account, and what you write there is public, so please leave out anything private.
 
 ## The rules
 

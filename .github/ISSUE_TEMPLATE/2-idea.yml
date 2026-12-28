@@ -1,0 +1,17 @@
+name: "Send an idea"
+description: "Something you would add to the game"
+title: "Idea: "
+body:
+  - type: markdown
+    attributes:
+      value: "Big or small, silly or serious. If your idea goes in, it goes in free for everybody, like the rest of the game. What you write here is public, so please leave out anything private."
+  - type: textarea
+    id: idea
+    attributes:
+      label: "What would you add?"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "What would make it fun?"
