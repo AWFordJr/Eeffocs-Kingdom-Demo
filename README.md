@@ -11,22 +11,24 @@ Don't feel like building? Turn on **Auto Mode**. Eeffoc builds the whole town hi
 | | |
 |---|---|
 | ![A town full of raccoons, houses, mills and mines](pictures/town.jpg) | ![Eeffoc and his Lady playing games on the couch](pictures/couch.jpg) |
-| **Your town.** 64 lots, up to level 100 | **The game room.** Twelve games on Eeffoc's couch |
+| **Your town.** 64 lots, up to level 100 | **The game room.** Fifteen games on Eeffoc's couch |
 | ![A raccoon miner standing on top of the mine](pictures/mine.jpg) | ![Raccoons fighting rabbits and boars on the road](pictures/road.jpg) |
 | **The mines.** Dig for ore, treasure and fossils | **The road.** Bandits, bosses, caves and other cities |
+| ![Eeffoc's Lady on the dock while TNT sends a pile of fish into the air](pictures/fishing.jpg) | ![A tabby cat and Eeffoc on the road](pictures/pets.jpg) |
+| **The pond.** Rod, net, TNT, or a bathtub on a crane | **Pets.** Strays you meet on the road, yours for good |
 
 ## Get the demo
 
-Version **1.11.0** · [What's new](WHATS-NEW.md)
+Version **1.12.0** · [What's new](WHATS-NEW.md)
 
 | For | Download | How to start |
 |---|---|---|
-| Android 7 or newer | [EeffocsKingdom-Demo.apk](EeffocsKingdom-Demo.apk) | Open the file on your phone and allow the install. **New:** not tested on a phone yet, so please tell us how it goes |
-| Windows 10 and 11, 64-bit | [EeffocsKingdom-Demo.exe](EeffocsKingdom-Demo.exe) | Double-click it. Nothing gets installed |
-| Linux, 64-bit Intel or AMD (x86-64) | [EeffocsKingdom-Demo-Linux](EeffocsKingdom-Demo-Linux) | Allow it to run as a program, then double-click it |
+| Android 7 or newer | [**Download**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/raw/main/EeffocsKingdom-Demo.apk) | Open the file on your phone and allow the install. |
+| Windows 10 and 11, 64-bit | [**Download**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/raw/main/EeffocsKingdom-Demo.exe) | Double-click it. Nothing gets installed |
+| Linux, 64-bit Intel or AMD (x86-64) | [**Download**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/raw/main/EeffocsKingdom-Demo-Linux) | Allow it to run as a program, then double-click it |
 
 - **Windows and Linux need a browser on the computer:** Edge, Chrome, Chromium or Brave. The game uses it to open its own window. Windows already has Edge.
-- **Windows may show a blue "protected your PC" box,** because the program has no paid certificate. Only download it from this page or TonyFord.us. To make sure your copy is the real one, compare it with [CHECKSUMS.txt](CHECKSUMS.txt): right-click the folder, open a terminal, and run `certutil -hashfile EeffocsKingdom-Demo.exe SHA256`. If it matches, choose **More info**, then **Run anyway**.
+- **Windows may show a blue "protected your PC" box,** because the program has no paid certificate. The download starts as soon as you tap it. Only get it from this page or TonyFord.us. To make sure your copy is the real one, compare it with [CHECKSUMS.txt](CHECKSUMS.txt): right-click the folder, open a terminal, and run `certutil -hashfile EeffocsKingdom-Demo.exe SHA256`. If it matches, choose **More info**, then **Run anyway**.
 - Everything is inside the file, music too. It works without the internet.
 
 ## Your town and updates
@@ -42,8 +44,10 @@ Version **1.11.0** · [What's new](WHATS-NEW.md)
 - **Auto Mode:** let Eeffoc build it and explain every move, or just watch and enjoy the music. On or off any time
 - Six bots with real jobs: they run the city, mine, fish, trade and scout
 - A road full of bandits, caves to dig, and other cities to find
-- A game room with twelve small games. Good scores earn peanuts, and peanuts buy boosts
-- Fishing, trade routes, heroes, a pet called Nugget, and a 20-song album
+- A game room with fifteen small games, three of them made only for this one. Good scores earn peanuts, and peanuts buy boosts
+- A fishing pond that grows until you need TNT, and magic ponds out on the road
+- Pets to meet and name: a tabby, a crow, a possum, a frog and a small dragon called Nugget
+- Trade routes, heroes, a gargoyle, and a 20-song album
 
 ## Send us your ideas
 
