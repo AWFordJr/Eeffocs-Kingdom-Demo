@@ -11,15 +11,17 @@ Don't feel like building? Turn on **Auto Mode**. Eeffoc builds the whole town hi
 | | |
 |---|---|
 | ![A town full of raccoons, houses, mills and mines](pictures/town.jpg) | ![Eeffoc and his Lady playing games on the couch](pictures/couch.jpg) |
-| **Your town.** 64 lots, up to level 100 | **The game room.** Fifteen games on Eeffoc's couch |
+| **Your town.** 64 lots, up to level 100 | **The game room.** Twenty games on Eeffoc's couch |
 | ![A raccoon miner standing on top of the mine](pictures/mine.jpg) | ![Raccoons fighting rabbits and boars on the road](pictures/road.jpg) |
 | **The mines.** Hire a crew and dig for ore, treasure and lost artifacts | **The road.** Bandits, bosses, caves and other cities |
 | ![Eeffoc's Lady on the dock while TNT sends a pile of fish into the air](pictures/fishing.jpg) | ![A tabby cat and Eeffoc on the road](pictures/pets.jpg) |
 | **The pond.** Rod, net, TNT, or a bathtub on a crane | **Pets.** Strays you meet on the road, yours for good |
+| ![Nova, a raccoon in a purple jacket, in her painted workshop](pictures/neighbors.jpg) | ![A teapot house, a tree house and a barge house by the water](pictures/coffee-creek.jpg) |
+| **The neighbors.** Six raccoons with their own towns and shops | **Coffee Creek.** Trade for a house and fix it up |
 
 ## Get the demo
 
-Version **1.13.0** · [What's new](WHATS-NEW.md)
+Version **1.14.0** · [What's new](WHATS-NEW.md)
 
 | For | Download | How to start |
 |---|---|---|
@@ -42,16 +44,18 @@ Version **1.13.0** · [What's new](WHATS-NEW.md)
 
 - Build a town with 64 lots, up to level 100
 - **Auto Mode:** let Eeffoc build it and explain every move, or just watch and enjoy the music. On or off any time
+- **Six neighbors** who run their own towns and shops. Buy, trade, and help them out with small jobs
+- **Six machines** to find, like a hog that works the fields and a goblin that sells your treasure
 - Six bots with real jobs: they run the city, mine, fish, trade and scout
 - A road full of bandits, caves to dig, and other cities to find
-- A game room with fifteen small games, three of them made only for this one. Good scores earn peanuts, and peanuts buy boosts
+- A game room with twenty small games. **Eight of them are only found in Eeffoc's Kingdom, not on my website.** Look for the crown. Good scores earn peanuts, and peanuts buy boosts
 - A fishing pond that grows until you need TNT, and magic ponds out on the road
 - Pets to meet and name: a tabby, a crow, a possum, a frog and a small dragon called Nugget
 - Trade routes, heroes, a gargoyle, and a 20-song album
 
 ## Send us your ideas
 
-It is a demo, and it is still growing. Open the **Issues** tab and tell us what you would add, or what broke. If something broke, please say which version you have, your phone or computer (Android 14, Windows 11 and so on), and what you did right before it happened.
+That is the whole point of this demo. **You play it, you tell us what you would add, and good ideas go in the game.** Open the [**Issues**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/issues) tab (you need a free GitHub account) and tell us what you would add, or what broke. If something broke, please say which version you have, your phone or computer (Android 14, Windows 11 and so on), and what you did right before it happened.
 
 ## The rules
 

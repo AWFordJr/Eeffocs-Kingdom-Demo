@@ -2,6 +2,39 @@
 
 By Anthony W. Ford, Jr. (Tony Ford) & AI Team
 
+## 1.14.0 (December 28, 2026)
+
+**You have neighbors now.**
+
+**Added**
+
+- **Six neighbors with their own towns:** Wick, Mossquill, Iris, Nova, Mira and Lil Sista. They build, earn and run their shops by themselves. Nobody tells them what to do, and that includes you.
+- **Their shops.** Seven keepsakes in each one that nobody else sells, plus everyday things. Pay with coins or trade goods. Buy every keepsake in a shop and you get three golden acorns.
+- **Small jobs for them.** Bring something, catch something, deliver a parcel. There is always another one, and there is no clock.
+- **Six machines to find:** the Hay Hog, the Lazy Reel, Old Clanky, the Coin Goblin, the Splinter Wagon and the Bean Engine. They do the work instead of your raccoons. They turn up from fishing, fighting, digging, quests, gifts and couch games.
+- **Five new couch games:** Repo Barge Balance, Acorn Junction, The Missing Mug, Royal Brew Relay and Pinecone Curling. That makes twenty. **Eight are only found in Eeffoc's Kingdom, not on the website.** They wear a crown.
+- **Castles in the road cities** always need something, and they pay coins for it. No limit.
+- **A keepsake shelf** in your house at Coffee Creek, and Coffee Creek is painted now.
+
+**Changed**
+
+- **Four of each resource.** Food, wood, stone, iron and gold have four spots each on the map. Raise one, or all of them.
+- **Your city lots are for the city.** Farms, mills, quarries and mines that were on lots moved over to the resource spots. Your town still makes just as much, and those lots are free to build on.
+- **Golden acorns can pay almost any price in town,** not just levels.
+- **Storage holds hours of work,** so it fills up a lot slower.
+- **On the road:** eating heals the whole team. A friend who goes down gets back up in 30 seconds. Everybody finds their own loot and buys their own gear, and shop gear gets better as you level up.
+- **Painted pets,** and the frog heals the whole team.
+- **Nut Vault gear** does something once you own it.
+- **The Lazy, Greedy and Foreman Acorns** became machines. If you had one, you have its machine.
+- **Auto Mode** leaves your screen where you put it. Every building shows its level.
+- **A Menu button** on the shops, your house and the game room, so you can always get out of there.
+
+**Fixed**
+
+- Auto no longer builds farms and mines on your city lots.
+- A quick double tap buys one thing, not two.
+- Loading a backup code keeps the town you had, with a button to bring it back.
+
 ## 1.13.0 (December 28, 2026)
 
 **Miners who really mine.**
