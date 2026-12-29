@@ -23,7 +23,7 @@ Don't feel like building? Turn on **Auto Mode**. Eeffoc builds the whole town hi
 
 ## Get the demo
 
-Version **1.15.0** · [What's new](WHATS-NEW.md)
+Version **1.16.0** · [What's new](WHATS-NEW.md)
 
 | For | Download | How to start |
 |---|---|---|

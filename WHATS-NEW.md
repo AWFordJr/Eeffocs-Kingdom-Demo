@@ -2,6 +2,20 @@
 
 By Anthony W. Ford, Jr. (Tony Ford) & AI Team
 
+## 1.16.0 (December 28, 2026)
+
+**Feed the dragon.**
+
+**Added**
+
+- **Ember acorns.** They only turn up in the mines, and not often. Look deeper for more. Save up 250, feed them to Nugget, and **he clears ten whole mines in one breath.** Everything he digs up is yours.
+- **Give some away.** Send 10,000, 100,000 or a million coins to folks who need it, to the bots' towns, or to your neighbors. It's at the Wishing Fountain, and they'll tell you what it meant to them.
+
+**Good to know**
+
+- Your town carries over. Install the new one over the old one.
+- Coins past 50 million still go to folks who need them by themselves. Nobody goes without.
+
 ## 1.15.0 (December 28, 2026)
 
 **The big one: a jukebox, a lot more couch games, and mines worth digging.**
