@@ -23,11 +23,11 @@ Don't feel like building? Turn on **Auto Mode**. Eeffoc builds the whole town hi
 
 ## Get the demo
 
-Version **2.1.0** · [What's new](WHATS-NEW.md)
+Version **2.1.1** · [What's new](WHATS-NEW.md)
 
 | For | Download | How to start |
 |---|---|---|
-| Android 7 or newer | [**Download**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/raw/main/EeffocsKingdom-Demo-2.1.0.apk) | Open the file on your phone and allow the install. |
+| Android 7 or newer | [**Download**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/raw/main/EeffocsKingdom-Demo-2.1.1.apk) | Open the file on your phone and allow the install. |
 | Windows 10 and 11, 64-bit | [**Download**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/raw/main/EeffocsKingdom-Demo.exe) | Double-click it. Nothing gets installed |
 | Linux, 64-bit Intel or AMD (x86-64) | [**Download**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/raw/main/EeffocsKingdom-Demo-Linux) | Allow it to run as a program, then double-click it |
 
@@ -37,7 +37,7 @@ Version **2.1.0** · [What's new](WHATS-NEW.md)
 
 ## Your town and updates
 
-- **Coming from an older version, 2.0.0 too?** Version 2.1.0 is a fresh start for everybody. Older towns don't carry over.
+- **Coming from an older version, 2.0.0 too?** Version 2.1 is a fresh start for everybody. Older towns don't carry over. Towns from 2.1.0 do.
 - **Windows:** your town is in the folder **Eeffoc Save Data**, next to the EXE. To update, put the new EXE in the same place. Keep that folder.
 - **Android:** install the new version over the old one. Uninstalling it deletes your town.
 - **Linux:** your town is in `~/.local/share/eeffocs-kingdom-demo`. Replace the program and keep that folder.

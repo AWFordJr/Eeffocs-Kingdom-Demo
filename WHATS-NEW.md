@@ -2,6 +2,25 @@
 
 By Anthony W. Ford, Jr. (Tony Ford) & AI Team
 
+## 2.1.1 (January 2, 2027)
+
+**The start isn't a struggle anymore.**
+
+I played 2.1.0 from level 1 and it was a royal pain. So this fixes it. Your town from 2.1.0 carries over, and if it's still small, it gets the new head start too.
+
+**Changed**
+
+- **The road is open from the first minute.** Pick a hero, go fight, find a mine. The first one is close by.
+- **The gold mine is open from the start.** So are all the other work spots in town.
+- **More to work with early on.** More goods and coins, two builders instead of one, and faster farms, woods and quarries at low levels.
+- **Auto Mode puts everything to work.** The raccoons use your goods and coins right away, swap what you have too much of, and only save for the next castle level, new land and builders.
+- **Auto keeps building while you're out fighting or mining.** With Auto off, nobody touches your coins while you're gone.
+
+**Fixed**
+
+- Auto and the city manager were spending the same wood against each other. That was the slow part.
+- The mine doesn't tell you to tap Auto mining before you have it.
+
 ## 2.1.0 (January 2, 2027)
 
 **New land, tools you earn, and villages to look after.**
