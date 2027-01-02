@@ -11,9 +11,9 @@ Don't feel like building? Turn on **Auto Mode**. Eeffoc builds the whole town hi
 | | |
 |---|---|
 | ![A town full of raccoons, houses, mills and mines](pictures/town.jpg) | ![Eeffoc and his Lady playing games on the couch](pictures/couch.jpg) |
-| **Your town.** 64 lots, up to level 100 | **The game room.** Thirty-four games on Eeffoc's couch |
+| **Your town.** 64 lots, up to level 1,000 | **The game room.** Thirty-four games on Eeffoc's couch |
 | ![A raccoon miner standing on top of the mine](pictures/mine.jpg) | ![Raccoons fighting rabbits and boars on the road](pictures/road.jpg) |
-| **The mines.** Hire a crew and dig for ore, treasure and lost artifacts | **The road.** Bandits, bosses, caves and other cities |
+| **The mines.** 5,000 meters down, twenty layers, and somebody stuck in the rock | **The road.** Bandits, bosses, caves and other cities |
 | ![Eeffoc's Lady on the dock while TNT sends a pile of fish into the air](pictures/fishing.jpg) | ![A tabby cat and Eeffoc on the road](pictures/pets.jpg) |
 | **The pond.** Rod, net, TNT, or a bathtub on a crane | **Pets.** Strays you meet on the road, yours for good |
 | ![Nova, a raccoon in a purple jacket, in her painted workshop](pictures/neighbors.jpg) | ![A teapot house, a tree house and a barge house by the water](pictures/coffee-creek.jpg) |
@@ -23,11 +23,11 @@ Don't feel like building? Turn on **Auto Mode**. Eeffoc builds the whole town hi
 
 ## Get the demo
 
-Version **1.16.0** · [What's new](WHATS-NEW.md)
+Version **2.0.0** · [What's new](WHATS-NEW.md)
 
 | For | Download | How to start |
 |---|---|---|
-| Android 7 or newer | [**Download**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/raw/main/EeffocsKingdom-Demo.apk) | Open the file on your phone and allow the install. |
+| Android 7 or newer | [**Download**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/raw/main/EeffocsKingdom-Demo-2.0.0.apk) | Open the file on your phone and allow the install. |
 | Windows 10 and 11, 64-bit | [**Download**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/raw/main/EeffocsKingdom-Demo.exe) | Double-click it. Nothing gets installed |
 | Linux, 64-bit Intel or AMD (x86-64) | [**Download**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/raw/main/EeffocsKingdom-Demo-Linux) | Allow it to run as a program, then double-click it |
 
@@ -37,6 +37,7 @@ Version **1.16.0** · [What's new](WHATS-NEW.md)
 
 ## Your town and updates
 
+- **Coming from 1.16 or older?** Version 2.0.0 is a fresh start for everybody. Old towns don't carry over. After this one, updates keep your town again.
 - **Windows:** your town is in the folder **Eeffoc Save Data**, next to the EXE. To update, put the new EXE in the same place. Keep that folder.
 - **Android:** install the new version over the old one. Uninstalling it deletes your town.
 - **Linux:** your town is in `~/.local/share/eeffocs-kingdom-demo`. Replace the program and keep that folder.
@@ -44,13 +45,15 @@ Version **1.16.0** · [What's new](WHATS-NEW.md)
 
 ## What is in it
 
-- Build a town with 64 lots, up to level 100
+- Build a town with 64 lots, up to level 1,000
 - **Auto Mode:** let Eeffoc build it and explain every move, or just watch and enjoy the music. On or off any time
 - **Six neighbors** who run their own towns and shops. Buy, trade, and help them out with small jobs
 - **Six machines** to find, like a hog that works the fields and a goblin that sells your treasure
 - Six bots with real jobs: they run the city, mine, fish, trade and scout
 - A road full of bandits, caves to dig, and other cities to find
-- A game room with thirty-four small games. **Twenty-three of them are only found in Eeffoc's Kingdom, not on my website.** Look for the crown. Good scores earn peanuts, and peanuts buy boosts
+- A game room with thirty-four small games. **Twenty-three of them are only found in Eeffoc's Kingdom, not on my website.** Look for the crown. Good scores pay loot
+- **Mines 5,000 meters deep,** with an elevator, a groundhog and a small dragon who likes crystals
+- **1,000 achievements,** and every one makes your kingdom better for good
 - A fishing pond that grows until you need TNT, and magic ponds out on the road
 - Pets to meet and name: a tabby, a crow, a possum, a frog and a small dragon called Nugget
 - **A jukebox in your house** with four of my own songs, in my own voice. One is there from the start, the other three are lost out in the world

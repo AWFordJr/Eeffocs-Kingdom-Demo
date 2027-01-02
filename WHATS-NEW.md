@@ -2,6 +2,50 @@
 
 By Anthony W. Ford, Jr. (Tony Ford) & AI Team
 
+## 2.0.0 (January 2, 2027)
+
+**A brand new kingdom. Everybody starts over.**
+
+This one changed so much that old towns don't carry over. Everybody is back at level 1, including me. From here on, your town stays with you through updates again.
+
+**The mines**
+
+- **5,000 meters deep.** Twenty layers, each with its own look and its own stone, from Mossrock at the top to the Bottom of Everything.
+- **Nobody is for hire.** In every mine a miner is stuck in the rock near the top. Get him out and he digs with you for good.
+- **The groundhog** turns up around 250 meters down. **Nugget the dragon** is at 800 or deeper.
+- Every 20 pink and blue crystals, Nugget clears the whole screen. 250 embers still get you ten whole mines in one breath.
+- **An elevator** that stops every 500 meters you've dug.
+- Picks are found in the rock, not bought.
+- **Auto mining never stops for anything.** Whatever turns up goes in the new "What I found" list, so you can read it later.
+- Strange things are down there. I'm not telling you about the door.
+
+**1,000 achievements**
+
+- Every one makes your kingdom a little better, for good. It's the only way to get a boost now. Nothing to buy, nothing that runs out.
+- The book shows how far along you are and what you get before you get it.
+- Every 20 achievements, your miners or the groundhog get better gear.
+- Clear 5,000 mines and the **Legendary Pick** is yours. Everything breaks in one hit, for your whole crew.
+
+**Golden nuts are the only nuts left**
+
+- They come from rare fish and from very deep in the mines. You can't buy them with anything.
+- Peanuts, mining nuts, creek nuts and the rest are gone.
+
+**Bigger**
+
+- The castle and every building go up to level 1,000. So does fishing.
+- A kingdom holds up to a billion of everything.
+- **For Others:** a storehouse that never gets full. What you don't have room for goes in, and it goes out a little every day to whoever has the least. Nobody goes without.
+- Short on goods? Flip a switch and coins cover what's missing.
+- One button raises everything you can pay for.
+
+**Fixed**
+
+- Room in the storehouse never shrinks when the castle goes up.
+- Menu works while you're fishing. Cast again really casts.
+- A neighbor pays what they said when you took the job.
+- Achievements show up as a line at the bottom now, not a window.
+
 ## 1.16.0 (December 28, 2026)
 
 **Feed the dragon.**
