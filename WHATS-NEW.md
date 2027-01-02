@@ -2,6 +2,31 @@
 
 By Anthony W. Ford, Jr. (Tony Ford) & AI Team
 
+## 2.1.0 (January 2, 2027)
+
+**New land, tools you earn, and villages to look after.**
+
+Everybody starts at level 1 with this one, and that includes towns from 2.0.0. Almost everything good comes from achievements now, so it starts even for all of us.
+
+**Added**
+
+- **New land.** Max out a kingdom and claim another piece of the world. No road and no fighting, just land. What you earned comes with you, and you can go back home any time.
+- **Villages that need a hand.** Two to start, two more on every new land. Give coins or a golden nut and they build: soup first, then a roof, all the way up to a town square with a banjo in it.
+- **Tools you earn by working.** Hoes, axes and picks, ten kinds of each. Cut enough wood and the next axes are yours. Nothing to buy.
+- **Finish everything now.** One tap, if you have the coins, and every job in town is done.
+- **One More Wave.** Sit down at the campfire in Rivergate, or don't. They keep coming until you say stop, and you lose nothing if you go down.
+- **Start a kingdom over** from castle level 100. You keep your achievements and get a star.
+- **Very rare things in the mines.** Two rings, a bag and a hot pepper. Good luck.
+- **How things work,** on the About page, in plain words.
+
+**Changed**
+
+- **The storehouse holds a billion of everything from the first day.** Nothing to upgrade.
+- **Everybody on the road is about your level,** so the fights, the experience and the drops stay worth it.
+- **Weapons and armor are earned** by leveling up your hero. The shops hand them over for free.
+- **Quest marks make sense now. !** means somebody has a quest. **?** means it's finished, go turn it in.
+- Paying coins to finish a building does it right there and closes the window.
+
 ## 2.0.0 (January 2, 2027)
 
 **A brand new kingdom. Everybody starts over.**

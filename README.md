@@ -23,11 +23,11 @@ Don't feel like building? Turn on **Auto Mode**. Eeffoc builds the whole town hi
 
 ## Get the demo
 
-Version **2.0.0** · [What's new](WHATS-NEW.md)
+Version **2.1.0** · [What's new](WHATS-NEW.md)
 
 | For | Download | How to start |
 |---|---|---|
-| Android 7 or newer | [**Download**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/raw/main/EeffocsKingdom-Demo-2.0.0.apk) | Open the file on your phone and allow the install. |
+| Android 7 or newer | [**Download**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/raw/main/EeffocsKingdom-Demo-2.1.0.apk) | Open the file on your phone and allow the install. |
 | Windows 10 and 11, 64-bit | [**Download**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/raw/main/EeffocsKingdom-Demo.exe) | Double-click it. Nothing gets installed |
 | Linux, 64-bit Intel or AMD (x86-64) | [**Download**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/raw/main/EeffocsKingdom-Demo-Linux) | Allow it to run as a program, then double-click it |
 
@@ -37,7 +37,7 @@ Version **2.0.0** · [What's new](WHATS-NEW.md)
 
 ## Your town and updates
 
-- **Coming from 1.16 or older?** Version 2.0.0 is a fresh start for everybody. Old towns don't carry over. After this one, updates keep your town again.
+- **Coming from an older version, 2.0.0 too?** Version 2.1.0 is a fresh start for everybody. Older towns don't carry over.
 - **Windows:** your town is in the folder **Eeffoc Save Data**, next to the EXE. To update, put the new EXE in the same place. Keep that folder.
 - **Android:** install the new version over the old one. Uninstalling it deletes your town.
 - **Linux:** your town is in `~/.local/share/eeffocs-kingdom-demo`. Replace the program and keep that folder.
@@ -45,12 +45,15 @@ Version **2.0.0** · [What's new](WHATS-NEW.md)
 
 ## What is in it
 
-- Build a town with 64 lots, up to level 1,000
+- Build a town with 64 lots, up to level 1,000. Max it out, then claim new land and build there too
+- **Villages that need a hand.** Give, and watch them build
+- **Tools you earn by working.** Cut enough wood and the next axes are yours
 - **Auto Mode:** let Eeffoc build it and explain every move, or just watch and enjoy the music. On or off any time
 - **Six neighbors** who run their own towns and shops. Buy, trade, and help them out with small jobs
 - **Six machines** to find, like a hog that works the fields and a goblin that sells your treasure
 - Six bots with real jobs: they run the city, mine, fish, trade and scout
-- A road full of bandits, caves to dig, and other cities to find
+- A road full of bandits who keep up with your level, caves to dig, and other cities to find
+- **One More Wave:** a campfire in Rivergate where they keep coming until you say stop
 - A game room with thirty-four small games. **Twenty-three of them are only found in Eeffoc's Kingdom, not on my website.** Look for the crown. Good scores pay loot
 - **Mines 5,000 meters deep,** with an elevator, a groundhog and a small dragon who likes crystals
 - **1,000 achievements,** and every one makes your kingdom better for good
